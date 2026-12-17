@@ -16,11 +16,13 @@ After installing the plugin, you can generate a new random note by following the
 
 The plugin provides the following settings to customize the generated note name:
 
-- **Length**: Number of characters in the random string.
-- **Use Uppercase**: Include uppercase letters in the random string.
-- **Use Lowercase**: Include lowercase letters in the random string.
-- **Use Numbers**: Include numbers in the random string.
-- **Use Symbols**: Include symbols in the random string.
+- **Target folder**: Optional folder path where new notes will be created (automatically created if it does not exist; leave empty to use Obsidian's default new-note location).
+- **Generator mode**: Choose between **Custom character set** and URL-safe **NanoID**.
+- **Length**: Number of characters in the generated note name.
+- **Use uppercase**: Include uppercase letters (`A-Z`) in custom mode.
+- **Use lowercase**: Include lowercase letters (`a-z`) in custom mode.
+- **Use numbers**: Include digits (`0-9`) in custom mode.
+- **Use symbols**: Include safe filename symbols in custom mode.
 
 You can access these settings by going to **Settings** > **Options** > **Community Plugins** > **obsidian-quick-file-name**. 🔧
 

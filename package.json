@@ -1,6 +1,6 @@
 {
 	"name": "quick-file-name",
-	"version": "1.0.1",
+	"version": "1.0.4",
 	"description": "This plugin generates a note with a random string as its name.",
 	"main": "main.js",
 	"scripts": {
@@ -13,7 +13,6 @@
 	"license": "GPL-3.0-only",
 	"devDependencies": {
 		"@types/node": "^16.11.6",
-		"builtin-modules": "3.3.0",
 		"esbuild": "^0.28.2",
 		"obsidian": "^1.5.7-1",
 		"tslib": "2.4.0",
